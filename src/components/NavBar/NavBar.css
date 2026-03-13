@@ -1,0 +1,12 @@
+ul{
+    display: flex;
+    gap: 20px;
+}
+
+a{
+    list-style: none;
+}
+
+a:hover{
+    color: #eee;
+}
